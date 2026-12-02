@@ -209,6 +209,7 @@ jobs:
           # golang/github.com/ghodss/yaml: mit and bsd-3-clause in one LICENSE; each is allowed on its own.
           # https://github.com/ghodss/yaml/blob/v1.0.0/LICENSE
           allow-dependencies-licenses: >-
+            pkg:npm/node-liblzma@2.2.0,
             pkg:golang/github.com/moby/spdystream,
             pkg:golang/github.com/opencontainers/go-digest,
             pkg:golang/github.com/ghodss/yaml,
